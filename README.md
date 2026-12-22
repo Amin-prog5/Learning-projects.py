@@ -1,20 +1,19 @@
-# Learning-projects.py
-This is a repository containing projects that Python used while learning
-# 💫 About Me:
-🔭 I’m currently working on: Arduino-based projects<br><br>🧑‍🤝‍🧑 I’m looking to collaborate on: Projects with anyone eager to learn or contribute—beginners welcome!<br><br>🌱 I’m currently learning: AI, Cybersecurity, Arduino, and Embedded Systems<br><br>💬 Ask me about: Arduino projects or getting started with embedded systems<br><br>⚡ Fun fact: I tend to overthink everything 😅
+# Learning Projects (Python)
 
+A collection of early Python practice and face recognition experiments.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/amin2mv) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@amin2mv) 
+## Files
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Amin-prog5&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Amin-prog5&theme=transparent&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Amin-prog5&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+| File | Description |
+| --- | --- |
+| `first project.py` | Maps a numeric score out of 100 to a letter grade (`A`–`F`) |
+| `Ai-part.py` | Real-time webcam face recognition (`opencv-python` + `face_recognition`) with `admin` / `regular` labels and an optional ESP32 HTTP helper (`send_to_esp32`, currently commented out) |
+| `bll-v6.2.py` | Extracts `SFace` facial embeddings from a local folder dataset with DeepFace and writes them to `known_faces.pkl` |
+| `blll-v6.py` | Google Colab notebook script covering Kaggle dataset download, image resizing, optional augmentation, DeepFace embeddings, Euclidean evaluation, and webcam prediction |
 
----
-[![](https://visitcount.itsvg.in/api?id=Amin-prog5&icon=0&color=0)](https://visitcount.itsvg.in)
+## Notes
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- `Ai-part.py` expects local reference photos (including one hardcoded Windows path) and targets a local LAN address (`192.168.1.166`) for the optional ESP32 call.
+- `bll-v6.2.py` uses a placeholder `dataset_path` you'll need to fill in.
+- `blll-v6.py` uses Colab `!pip` magics and `google.colab.files`, so it is meant to run in Google Colab rather than directly as a local script.
+- `first project.py` uses `score > 90` instead of `score >= 90`, so `90` falls through to the `else` branch.
